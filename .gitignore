@@ -1,0 +1,29 @@
+# node_modules
+node_modules/
+
+# Production
+dist/
+
+# Misc
+.DS_Store
+*.log
+
+# Local env files
+.env.local
+.env.*.local
+
+# Android
+android/.gradle
+android/build
+android/captures
+android/local.properties
+android/*.iml
+
+# Capacitor
+/www
+/android/app/src/main/assets/public
+/android/app/src/main/assets/capacitor.config.json
+/android/app/src/main/assets/capacitor.plugins.json
+/android/app/build
+/android/app/release
+/android/app/debug
